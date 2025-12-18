@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nayera Adel - Educational Informatics Specialist & Web Developer Portfolio">
+    <meta name="keywords" content="Web Developer, Django, Python, HTML, CSS, JavaScript, Portfolio">
+    <meta name="author" content="Nayera Adel">
+    <title>Nayera Adel | Web Developer Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">NA</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="bi bi-list"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-particles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Nayera Adel</h1>
+                <h2 class="hero-title">
+                    <span class="typing-text"></span>
+                    <span class="cursor">|</span>
+                </h2>
+                <p class="hero-description">
+                    Educational Informatics Specialist with a passion for building
+                    beautiful, responsive web applications.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">
+                        <i class="bi bi-briefcase"></i> View My Work
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="bi bi-envelope"></i> Contact Me
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/nairaadel816-spec" target="_blank" class="social-link"
+                        aria-label="GitHub">
+                        <i class="bi bi-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="mailto:your-email@example.com" class="social-link" aria-label="Email">
+                        <i class="bi bi-envelope-fill"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-shape"></div>
+                <div class="hero-avatar">
+                    <img src="WhatsApp Image 2025-12-18 at 7.06.40 PM.jpeg" alt="Nayera Adel">
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="bi bi-chevron-double-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span> About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        I am <strong>Nayera Adel AbdelFatah</strong>, an Educational Informatics
+                        Specialist with a strong passion for web development and technology.
+                    </p>
+                    <p>
+                        I have experience in building responsive websites and web applications,
+                        and I'm always eager to learn new technologies and improve my technical skills.
+                    </p>
+                    <p>
+                        I am highly motivated, detail-oriented, and able to work both
+                        independently and as part of a team.
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="bi bi-mortarboard-fill"></i>
+                            <div>
+                                <h4>Education</h4>
+                                <p>Faculty of Special Education</p>
+                                <span>Educational Informatics - Very Good</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Port Said, Egypt</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="bi bi-translate"></i>
+                            <div>
+                                <h4>Languages</h4>
+                                <p>Arabic (Native) • English (B1) • French (B1)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span> Skills
+            </h2>
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3 class="skills-heading">
+                        <i class="bi bi-code-slash"></i> Technical Skills
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="bi bi-filetype-html"></i>
+                            </div>
+                            <h4>HTML5</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="bi bi-filetype-css"></i>
+                            </div>
+                            <h4>CSS3</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="bi bi-filetype-js"></i>
+                            </div>
+                            <h4>JavaScript</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="bi bi-filetype-py"></i>
+                            </div>
+                            <h4>Python</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="bi bi-box"></i>
+                            </div>
+                            <h4>Django</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <i class="bi bi-git"></i>
+                            </div>
+                            <h4>Git & GitHub</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3 class="skills-heading">
+                        <i class="bi bi-stars"></i> Soft Skills
+                    </h3>
+                    <div class="soft-skills-grid">
+                        <div class="soft-skill">
+                            <i class="bi bi-people-fill"></i>
+                            <span>Leadership</span>
+                        </div>
+                        <div class="soft-skill">
+                            <i class="bi bi-chat-dots-fill"></i>
+                            <span>Communication</span>
+                        </div>
+                        <div class="soft-skill">
+                            <i class="bi bi-easel-fill"></i>
+                            <span>Presentation</span>
+                        </div>
+                        <div class="soft-skill">
+                            <i class="bi bi-lightbulb-fill"></i>
+                            <span>Innovation</span>
+                        </div>
+                        <div class="soft-skill">
+                            <i class="bi bi-heart-fill"></i>
+                            <span>Work Ethics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span> Portfolio
+            </h2>
+            <div class="portfolio-grid">
+                <div class="project-card featured">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="bi bi-book-half"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo">
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                </a>
+                                <a href="https://github.com/nairaadel816-spec" class="project-link" title="GitHub">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-label">Featured Project</span>
+                        <h3 class="project-title">Book Store Web Application</h3>
+                        <p class="project-description">
+                            A full-featured Django web application for managing a book store.
+                            Includes user authentication, CRUD operations, search functionality,
+                            and responsive design.
+                        </p>
+                        <div class="project-tech">
+                            <span>Django</span>
+                            <span>Python</span>
+                            <span>Bootstrap</span>
+                            <span>SQLite</span>
+                        </div>
+                        <div class="project-features">
+                            <div class="feature">
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>CRUD Operations</span>
+                            </div>
+                            <div class="feature">
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>User Authentication</span>
+                            </div>
+                            <div class="feature">
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Responsive Design</span>
+                            </div>
+                            <div class="feature">
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Search & Filter</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-cta">
+                <p>More projects coming soon...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04.</span> Get In Touch
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-intro">
+                        I'm currently looking for new opportunities. Whether you have a
+                        question or just want to say hi, I'll get back to you as soon as possible!
+                    </p>
+                    <div class="contact-details">
+                        <a href="mailto:your-email@example.com" class="contact-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>your-email@example.com</span>
+                        </a>
+                        <a href="tel:+201221458405" class="contact-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>+20 122 145 8405</span>
+                        </a>
+                        <div class="contact-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Port Said, Egypt</span>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://github.com/nairaadel816-spec" target="_blank" class="social-btn">
+                            <i class="bi bi-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://linkedin.com/" target="_blank" class="social-btn">
+                            <i class="bi bi-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Designed & Built by <strong>Nayera Adel</strong>
+                </p>
+                <p class="footer-copyright">
+                    © 2025 All Rights Reserved
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
